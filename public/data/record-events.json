@@ -7904,6 +7904,70 @@
           "new": 1091774
         }
       }
+    },
+    {
+      "recordKey": "SPY|2026-12-03",
+      "ticker": "SPY",
+      "sessionDate": "2026-12-03",
+      "kind": "revised",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "detectedAt": "2026-12-04T11:39:03Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "volume": {
+          "old": 35735299,
+          "new": 36654300
+        }
+      }
+    },
+    {
+      "recordKey": "QQQ|2026-12-03",
+      "ticker": "QQQ",
+      "sessionDate": "2026-12-03",
+      "kind": "revised",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "detectedAt": "2026-12-04T11:39:03Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "volume": {
+          "old": 38002096,
+          "new": 39451400
+        }
+      }
+    },
+    {
+      "recordKey": "BND|2026-12-03",
+      "ticker": "BND",
+      "sessionDate": "2026-12-03",
+      "kind": "revised",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "detectedAt": "2026-12-04T11:39:03Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "volume": {
+          "old": 11334562,
+          "new": 11590800
+        }
+      }
+    },
+    {
+      "recordKey": "USA|2026-12-03",
+      "ticker": "USA",
+      "sessionDate": "2026-12-03",
+      "kind": "revised",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "detectedAt": "2026-12-04T11:39:03Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "volume": {
+          "old": 1091774,
+          "new": 1091800
+        }
+      }
     }
   ]
 }
