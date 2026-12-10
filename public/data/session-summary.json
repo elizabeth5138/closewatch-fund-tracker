@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "session_date": "2026-12-08",
-  "summary": "The latest watchlist session resolved cleanly, with published closes available across the monitored funds. Daily price moves were mixed across the watchlist.",
+  "session_date": "2026-12-09",
+  "summary": "The latest watchlist session resolved cleanly, with published closes available across the monitored funds. Daily price moves were broadly positive across the watchlist.",
   "source": "template",
   "model": "liquid/lfm-3-1.7b:free",
   "model_router": "openrouter/free",
-  "generated_at": "2026-12-09T07:52:25Z",
-  "attempt_date_utc": "2026-12-09",
-  "attempted_at": "2026-12-09T07:52:25Z",
-  "input_digest": "sha256:7247908c75d79c17beed9e8bcab373d10ad79572e20bec40126ef2b0784c1873",
+  "generated_at": "2026-12-10T11:29:37Z",
+  "attempt_date_utc": "2026-12-10",
+  "attempted_at": "2026-12-10T11:29:37Z",
+  "input_digest": "sha256:52c9040a8e30ab25343f0e7e23e2a5b9c94c360b7b901e1651c5f28de419b5d9",
   "input": {
-    "session_date": "2026-12-08",
+    "session_date": "2026-12-09",
     "funds": [
       {
         "ticker": "SPY",
         "kind": "ETF",
         "status": "priced",
-        "previous_close": "724.359985",
+        "previous_close": "724.750000",
         "returns": {
-          "oneDay": "+0.45%",
-          "oneWeek": "-1.99%",
-          "oneMonth": "-1.49%",
-          "ytd": "+6.22%"
+          "oneDay": "+0.05%",
+          "oneWeek": "-1.91%",
+          "oneMonth": "-3.71%",
+          "ytd": "+6.28%"
         }
       },
       {
         "ticker": "QQQ",
         "kind": "ETF",
         "status": "priced",
-        "previous_close": "649.729980",
+        "previous_close": "653.690002",
         "returns": {
-          "oneDay": "+0.86%",
-          "oneWeek": "-3.03%",
-          "oneMonth": "-0.97%",
-          "ytd": "+5.77%"
+          "oneDay": "+0.61%",
+          "oneWeek": "-1.89%",
+          "oneMonth": "-3.78%",
+          "ytd": "+6.41%"
         }
       },
       {
         "ticker": "BND",
         "kind": "ETF",
         "status": "priced",
-        "previous_close": "70.879997",
+        "previous_close": "71.129997",
         "returns": {
-          "oneDay": "-0.07%",
-          "oneWeek": "+0.30%",
-          "oneMonth": "-0.99%",
-          "ytd": "-4.31%"
+          "oneDay": "+0.35%",
+          "oneWeek": "+0.69%",
+          "oneMonth": "-0.68%",
+          "ytd": "-3.97%"
         }
       },
       {
         "ticker": "USA",
         "kind": "CEF",
         "status": "priced",
-        "previous_close": "5.720000",
+        "previous_close": "5.730000",
         "returns": {
-          "oneDay": "-0.17%",
-          "oneWeek": "-1.38%",
-          "oneMonth": "-4.03%",
-          "ytd": "-8.92%"
+          "oneDay": "+0.17%",
+          "oneWeek": "-1.88%",
+          "oneMonth": "-5.45%",
+          "ytd": "-8.76%"
         }
       }
     ],
