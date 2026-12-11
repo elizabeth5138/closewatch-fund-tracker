@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T11:29:37Z",
-  "marketSession": "2026-12-09",
+  "generatedAt": "2026-12-11T12:15:21Z",
+  "marketSession": "2026-12-10",
   "source": "Yahoo Finance via yfinance",
   "currency": "USD",
   "returnType": "price",
@@ -24,18 +24,17 @@
       "name": "SPDR S&P 500 ETF Trust",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-09",
+      "sessionDate": "2026-12-10",
       "status": "priced",
-      "price": "724.750000",
-      "volume": 46348000,
+      "price": "703.500000",
+      "volume": 69569000,
       "returns": {
-        "oneDay": "+0.05%",
-        "oneWeek": "-1.91%",
-        "oneMonth": "-3.71%",
-        "ytd": "+6.28%"
+        "oneDay": "-2.93%",
+        "oneWeek": "-4.83%",
+        "oneMonth": "-6.19%",
+        "ytd": "+3.16%"
       },
       "sparkline": [
-        "722.289978",
         "718.780029",
         "716.700012",
         "728.320007",
@@ -46,7 +45,8 @@
         "728.080017",
         "721.140015",
         "724.359985",
-        "724.750000"
+        "724.750000",
+        "703.500000"
       ],
       "error": null,
       "version": 1
@@ -57,18 +57,17 @@
       "name": "Invesco QQQ Trust",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-09",
+      "sessionDate": "2026-12-10",
       "status": "priced",
-      "price": "653.690002",
-      "volume": 44451600,
+      "price": "632.599976",
+      "volume": 57969800,
       "returns": {
-        "oneDay": "+0.61%",
-        "oneWeek": "-1.89%",
-        "oneMonth": "-3.78%",
-        "ytd": "+6.41%"
+        "oneDay": "-3.23%",
+        "oneWeek": "-5.89%",
+        "oneMonth": "-6.25%",
+        "ytd": "+2.98%"
       },
       "sparkline": [
-        "651.030029",
         "638.099976",
         "633.929993",
         "650.989990",
@@ -79,7 +78,8 @@
         "654.409973",
         "644.159973",
         "649.729980",
-        "653.690002"
+        "653.690002",
+        "632.599976"
       ],
       "error": null,
       "version": 1
@@ -90,18 +90,17 @@
       "name": "Vanguard Total Bond Market ETF",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-09",
+      "sessionDate": "2026-12-10",
       "status": "priced",
-      "price": "71.129997",
-      "volume": 10019900,
+      "price": "71.250000",
+      "volume": 18882400,
       "returns": {
-        "oneDay": "+0.35%",
-        "oneWeek": "+0.69%",
-        "oneMonth": "-0.68%",
-        "ytd": "-3.97%"
+        "oneDay": "+0.17%",
+        "oneWeek": "+0.86%",
+        "oneMonth": "+0.17%",
+        "ytd": "-3.81%"
       },
       "sparkline": [
-        "71.360001",
         "71.360001",
         "71.599998",
         "71.379997",
@@ -112,7 +111,8 @@
         "70.910004",
         "70.930000",
         "70.879997",
-        "71.129997"
+        "71.129997",
+        "71.250000"
       ],
       "error": null,
       "version": 1
@@ -123,18 +123,17 @@
       "name": "Liberty All-Star Equity Fund",
       "kind": "CEF",
       "currency": "USD",
-      "sessionDate": "2026-12-09",
+      "sessionDate": "2026-12-10",
       "status": "priced",
-      "price": "5.730000",
-      "volume": 2034400,
+      "price": "5.550000",
+      "volume": 2092300,
       "returns": {
-        "oneDay": "+0.17%",
-        "oneWeek": "-1.88%",
-        "oneMonth": "-5.45%",
-        "ytd": "-8.76%"
+        "oneDay": "-3.14%",
+        "oneWeek": "-5.13%",
+        "oneMonth": "-8.26%",
+        "ytd": "-11.62%"
       },
       "sparkline": [
-        "5.590000",
         "5.650000",
         "5.640000",
         "5.760000",
@@ -145,7 +144,8 @@
         "5.790000",
         "5.730000",
         "5.720000",
-        "5.730000"
+        "5.730000",
+        "5.550000"
       ],
       "error": null,
       "version": 1
