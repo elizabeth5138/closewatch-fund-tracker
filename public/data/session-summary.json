@@ -1,63 +1,63 @@
 {
   "schemaVersion": 1,
-  "session_date": "2026-12-15",
+  "session_date": "2026-12-14",
   "summary": "The latest watchlist session resolved cleanly, with published closes available across the monitored funds. Daily price moves were mixed across the watchlist.",
   "source": "template",
   "model": "nvidia/nemotron-3.5-super-vl:free",
   "model_router": "openrouter/free",
-  "generated_at": "2026-12-15T16:57:48Z",
-  "attempt_date_utc": "2026-12-15",
-  "attempted_at": "2026-12-15T16:57:48Z",
-  "input_digest": "sha256:096ce74f965b227464e802c83c1db9c1e81abc7ed80a082d4a364578f620d47e",
+  "generated_at": "2026-12-16T10:16:03Z",
+  "attempt_date_utc": "2026-12-16",
+  "attempted_at": "2026-12-16T10:16:03Z",
+  "input_digest": "sha256:82a98e664cd0f666c09a00257b781a48d72736969a4ea708949531a381a48ac6",
   "input": {
-    "session_date": "2026-12-15",
+    "session_date": "2026-12-14",
     "funds": [
       {
         "ticker": "SPY",
         "kind": "ETF",
         "status": "priced",
-        "previous_close": "694.729980",
+        "previous_close": "697.429993",
         "returns": {
-          "oneDay": "-0.39%",
-          "oneWeek": "-4.09%",
-          "oneMonth": "-7.91%",
-          "ytd": "+1.88%"
+          "oneDay": "-1.11%",
+          "oneWeek": "-3.29%",
+          "oneMonth": "-7.55%",
+          "ytd": "+2.27%"
         }
       },
       {
         "ticker": "QQQ",
         "kind": "ETF",
         "status": "priced",
-        "previous_close": "634.300110",
+        "previous_close": "631.799988",
         "returns": {
-          "oneDay": "+0.40%",
-          "oneWeek": "-2.37%",
-          "oneMonth": "-6.71%",
-          "ytd": "+3.25%"
+          "oneDay": "-1.37%",
+          "oneWeek": "-1.92%",
+          "oneMonth": "-7.07%",
+          "ytd": "+2.85%"
         }
       },
       {
         "ticker": "BND",
         "kind": "ETF",
         "status": "priced",
-        "previous_close": "71.498596",
+        "previous_close": "71.510002",
         "returns": {
-          "oneDay": "-0.02%",
-          "oneWeek": "+0.87%",
-          "oneMonth": "+1.33%",
-          "ytd": "-3.47%"
+          "oneDay": "+0.24%",
+          "oneWeek": "+0.82%",
+          "oneMonth": "+1.35%",
+          "ytd": "-3.46%"
         }
       },
       {
         "ticker": "USA",
         "kind": "CEF",
         "status": "priced",
-        "previous_close": "5.470000",
+        "previous_close": "5.500000",
         "returns": {
-          "oneDay": "-0.55%",
-          "oneWeek": "-4.37%",
-          "oneMonth": "-7.13%",
-          "ytd": "-12.90%"
+          "oneDay": "-0.36%",
+          "oneWeek": "-4.01%",
+          "oneMonth": "-6.62%",
+          "ytd": "-12.42%"
         }
       }
     ],
