@@ -8832,6 +8832,102 @@
           "new": 4906550
         }
       }
+    },
+    {
+      "recordKey": "SPY|2026-12-17",
+      "ticker": "SPY",
+      "sessionDate": "2026-12-17",
+      "kind": "created",
+      "fromVersion": 0,
+      "toVersion": 1,
+      "detectedAt": "2026-12-18T02:38:13Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "status": {
+          "old": null,
+          "new": "priced"
+        },
+        "price": {
+          "old": null,
+          "new": "719.140015"
+        },
+        "volume": {
+          "old": null,
+          "new": 75666100
+        }
+      }
+    },
+    {
+      "recordKey": "QQQ|2026-12-17",
+      "ticker": "QQQ",
+      "sessionDate": "2026-12-17",
+      "kind": "created",
+      "fromVersion": 0,
+      "toVersion": 1,
+      "detectedAt": "2026-12-18T02:38:13Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "status": {
+          "old": null,
+          "new": "priced"
+        },
+        "price": {
+          "old": null,
+          "new": "667.390015"
+        },
+        "volume": {
+          "old": null,
+          "new": 59438000
+        }
+      }
+    },
+    {
+      "recordKey": "BND|2026-12-17",
+      "ticker": "BND",
+      "sessionDate": "2026-12-17",
+      "kind": "created",
+      "fromVersion": 0,
+      "toVersion": 1,
+      "detectedAt": "2026-12-18T02:38:13Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "status": {
+          "old": null,
+          "new": "priced"
+        },
+        "price": {
+          "old": null,
+          "new": "70.790001"
+        },
+        "volume": {
+          "old": null,
+          "new": 12706600
+        }
+      }
+    },
+    {
+      "recordKey": "USA|2026-12-17",
+      "ticker": "USA",
+      "sessionDate": "2026-12-17",
+      "kind": "created",
+      "fromVersion": 0,
+      "toVersion": 1,
+      "detectedAt": "2026-12-18T02:38:13Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "status": {
+          "old": null,
+          "new": "priced"
+        },
+        "price": {
+          "old": null,
+          "new": "5.500000"
+        },
+        "volume": {
+          "old": null,
+          "new": 2658383
+        }
+      }
     }
   ]
 }
