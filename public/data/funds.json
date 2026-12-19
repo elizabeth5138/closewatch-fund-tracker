@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T02:38:13Z",
+  "generatedAt": "2026-12-19T02:31:02Z",
   "marketSession": "2026-12-17",
   "source": "Yahoo Finance via yfinance",
   "currency": "USD",
@@ -27,7 +27,7 @@
       "sessionDate": "2026-12-17",
       "status": "priced",
       "price": "719.140015",
-      "volume": 75666100,
+      "volume": 76297100,
       "returns": {
         "oneDay": "+3.30%",
         "oneWeek": "+2.22%",
@@ -49,7 +49,7 @@
         "719.140015"
       ],
       "error": null,
-      "version": 1
+      "version": 2
     },
     {
       "id": "qqq",
@@ -60,7 +60,7 @@
       "sessionDate": "2026-12-17",
       "status": "priced",
       "price": "667.390015",
-      "volume": 59438000,
+      "volume": 60190600,
       "returns": {
         "oneDay": "+4.45%",
         "oneWeek": "+5.50%",
@@ -82,7 +82,7 @@
         "667.390015"
       ],
       "error": null,
-      "version": 1
+      "version": 2
     },
     {
       "id": "bnd",
@@ -126,7 +126,7 @@
       "sessionDate": "2026-12-17",
       "status": "priced",
       "price": "5.500000",
-      "volume": 2658383,
+      "volume": 2658500,
       "returns": {
         "oneDay": "+2.23%",
         "oneWeek": "-0.90%",
@@ -148,7 +148,7 @@
         "5.500000"
       ],
       "error": null,
-      "version": 1
+      "version": 2
     }
   ]
 }
