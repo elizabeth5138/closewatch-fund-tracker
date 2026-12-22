@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T02:31:02Z",
-  "marketSession": "2026-12-17",
+  "generatedAt": "2026-12-22T04:05:14Z",
+  "marketSession": "2026-12-21",
   "source": "Yahoo Finance via yfinance",
   "currency": "USD",
   "returnType": "price",
@@ -24,19 +24,17 @@
       "name": "SPDR S&P 500 ETF Trust",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-17",
+      "sessionDate": "2026-12-21",
       "status": "priced",
-      "price": "719.140015",
-      "volume": 76297100,
+      "price": "731.479980",
+      "volume": 49893600,
       "returns": {
-        "oneDay": "+3.30%",
-        "oneWeek": "+2.22%",
-        "oneMonth": "-1.82%",
-        "ytd": "+5.46%"
+        "oneDay": "+0.56%",
+        "oneWeek": "+4.88%",
+        "oneMonth": "+6.04%",
+        "ytd": "+7.27%"
       },
       "sparkline": [
-        "738.859985",
-        "739.179993",
         "728.080017",
         "721.140015",
         "724.359985",
@@ -46,10 +44,12 @@
         "697.429993",
         "688.570007",
         "696.150024",
-        "719.140015"
+        "719.140015",
+        "727.390015",
+        "731.479980"
       ],
       "error": null,
-      "version": 2
+      "version": 1
     },
     {
       "id": "qqq",
@@ -57,19 +57,17 @@
       "name": "Invesco QQQ Trust",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-17",
+      "sessionDate": "2026-12-21",
       "status": "priced",
-      "price": "667.390015",
-      "volume": 60190600,
+      "price": "677.989990",
+      "volume": 43504100,
       "returns": {
-        "oneDay": "+4.45%",
-        "oneWeek": "+5.50%",
-        "oneMonth": "+1.59%",
-        "ytd": "+8.64%"
+        "oneDay": "+0.01%",
+        "oneWeek": "+7.31%",
+        "oneMonth": "+11.43%",
+        "ytd": "+10.37%"
       },
       "sparkline": [
-        "666.260010",
-        "672.159973",
         "654.409973",
         "644.159973",
         "649.729980",
@@ -79,10 +77,12 @@
         "631.799988",
         "626.530029",
         "638.940002",
-        "667.390015"
+        "667.390015",
+        "677.900024",
+        "677.989990"
       ],
       "error": null,
-      "version": 2
+      "version": 1
     },
     {
       "id": "bnd",
@@ -90,19 +90,17 @@
       "name": "Vanguard Total Bond Market ETF",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-17",
+      "sessionDate": "2026-12-21",
       "status": "priced",
-      "price": "70.790001",
-      "volume": 12706600,
+      "price": "70.720001",
+      "volume": 14425200,
       "returns": {
-        "oneDay": "-0.83%",
-        "oneWeek": "-0.65%",
-        "oneMonth": "+0.11%",
-        "ytd": "-4.43%"
+        "oneDay": "-0.21%",
+        "oneWeek": "-1.10%",
+        "oneMonth": "-0.86%",
+        "ytd": "-4.52%"
       },
       "sparkline": [
-        "70.639999",
-        "70.639999",
         "70.910004",
         "70.930000",
         "70.879997",
@@ -112,7 +110,9 @@
         "71.510002",
         "71.550003",
         "71.379997",
-        "70.790001"
+        "70.790001",
+        "70.870003",
+        "70.720001"
       ],
       "error": null,
       "version": 1
@@ -123,19 +123,17 @@
       "name": "Liberty All-Star Equity Fund",
       "kind": "CEF",
       "currency": "USD",
-      "sessionDate": "2026-12-17",
+      "sessionDate": "2026-12-21",
       "status": "priced",
-      "price": "5.500000",
-      "volume": 2658500,
+      "price": "5.640000",
+      "volume": 2069205,
       "returns": {
-        "oneDay": "+2.23%",
-        "oneWeek": "-0.90%",
-        "oneMonth": "-3.34%",
-        "ytd": "-12.42%"
+        "oneDay": "+0.71%",
+        "oneWeek": "+2.55%",
+        "oneMonth": "+4.44%",
+        "ytd": "-10.19%"
       },
       "sparkline": [
-        "5.840000",
-        "5.850000",
         "5.790000",
         "5.730000",
         "5.720000",
@@ -145,10 +143,12 @@
         "5.500000",
         "5.370000",
         "5.380000",
-        "5.500000"
+        "5.500000",
+        "5.600000",
+        "5.640000"
       ],
       "error": null,
-      "version": 2
+      "version": 1
     }
   ]
 }
