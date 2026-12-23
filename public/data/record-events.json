@@ -9072,6 +9072,54 @@
           "new": 2069205
         }
       }
+    },
+    {
+      "recordKey": "SPY|2026-12-21",
+      "ticker": "SPY",
+      "sessionDate": "2026-12-21",
+      "kind": "revised",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "detectedAt": "2026-12-23T03:33:19Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "volume": {
+          "old": 49893600,
+          "new": 49968900
+        }
+      }
+    },
+    {
+      "recordKey": "QQQ|2026-12-21",
+      "ticker": "QQQ",
+      "sessionDate": "2026-12-21",
+      "kind": "revised",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "detectedAt": "2026-12-23T03:33:19Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "volume": {
+          "old": 43504100,
+          "new": 43646000
+        }
+      }
+    },
+    {
+      "recordKey": "USA|2026-12-21",
+      "ticker": "USA",
+      "sessionDate": "2026-12-21",
+      "kind": "revised",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "detectedAt": "2026-12-23T03:33:19Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "volume": {
+          "old": 2069205,
+          "new": 2069200
+        }
+      }
     }
   ]
 }
