@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T03:33:19Z",
-  "marketSession": "2026-12-21",
+  "generatedAt": "2026-12-24T03:38:09Z",
+  "marketSession": "2026-12-23",
   "source": "Yahoo Finance via yfinance",
   "currency": "USD",
   "returnType": "price",
@@ -24,19 +24,17 @@
       "name": "SPDR S&P 500 ETF Trust",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-21",
+      "sessionDate": "2026-12-23",
       "status": "priced",
-      "price": "731.479980",
-      "volume": 49968900,
+      "price": "734.440002",
+      "volume": 34046700,
       "returns": {
-        "oneDay": "+0.56%",
-        "oneWeek": "+4.88%",
-        "oneMonth": "+6.04%",
-        "ytd": "+7.27%"
+        "oneDay": "+0.79%",
+        "oneWeek": "+5.50%",
+        "oneMonth": "+1.68%",
+        "ytd": "+7.70%"
       },
       "sparkline": [
-        "728.080017",
-        "721.140015",
         "724.359985",
         "724.750000",
         "703.500000",
@@ -46,10 +44,12 @@
         "696.150024",
         "719.140015",
         "727.390015",
-        "731.479980"
+        "731.479980",
+        "728.700012",
+        "734.440002"
       ],
       "error": null,
-      "version": 2
+      "version": 1
     },
     {
       "id": "qqq",
@@ -57,19 +57,17 @@
       "name": "Invesco QQQ Trust",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-21",
+      "sessionDate": "2026-12-23",
       "status": "priced",
-      "price": "677.989990",
-      "volume": 43646000,
+      "price": "677.260010",
+      "volume": 30358800,
       "returns": {
-        "oneDay": "+0.01%",
-        "oneWeek": "+7.31%",
-        "oneMonth": "+11.43%",
-        "ytd": "+10.37%"
+        "oneDay": "+1.21%",
+        "oneWeek": "+6.00%",
+        "oneMonth": "+4.03%",
+        "ytd": "+10.25%"
       },
       "sparkline": [
-        "654.409973",
-        "644.159973",
         "649.729980",
         "653.690002",
         "632.599976",
@@ -79,10 +77,12 @@
         "638.940002",
         "667.390015",
         "677.900024",
-        "677.989990"
+        "677.989990",
+        "669.190002",
+        "677.260010"
       ],
       "error": null,
-      "version": 2
+      "version": 1
     },
     {
       "id": "bnd",
@@ -90,19 +90,17 @@
       "name": "Vanguard Total Bond Market ETF",
       "kind": "ETF",
       "currency": "USD",
-      "sessionDate": "2026-12-21",
+      "sessionDate": "2026-12-23",
       "status": "priced",
-      "price": "70.720001",
-      "volume": 14425200,
+      "price": "70.750000",
+      "volume": 14275200,
       "returns": {
-        "oneDay": "-0.21%",
-        "oneWeek": "-1.10%",
-        "oneMonth": "-0.86%",
-        "ytd": "-4.52%"
+        "oneDay": "+0.01%",
+        "oneWeek": "-0.88%",
+        "oneMonth": "-0.85%",
+        "ytd": "-4.48%"
       },
       "sparkline": [
-        "70.910004",
-        "70.930000",
         "70.879997",
         "71.129997",
         "71.250000",
@@ -112,7 +110,9 @@
         "71.379997",
         "70.790001",
         "70.870003",
-        "70.720001"
+        "70.720001",
+        "70.739998",
+        "70.750000"
       ],
       "error": null,
       "version": 1
@@ -123,19 +123,17 @@
       "name": "Liberty All-Star Equity Fund",
       "kind": "CEF",
       "currency": "USD",
-      "sessionDate": "2026-12-21",
+      "sessionDate": "2026-12-23",
       "status": "priced",
       "price": "5.640000",
-      "volume": 2069200,
+      "volume": 1216655,
       "returns": {
-        "oneDay": "+0.71%",
-        "oneWeek": "+2.55%",
-        "oneMonth": "+4.44%",
+        "oneDay": "+0.36%",
+        "oneWeek": "+4.83%",
+        "oneMonth": "+0.89%",
         "ytd": "-10.19%"
       },
       "sparkline": [
-        "5.790000",
-        "5.730000",
         "5.720000",
         "5.730000",
         "5.550000",
@@ -145,10 +143,12 @@
         "5.380000",
         "5.500000",
         "5.600000",
+        "5.640000",
+        "5.620000",
         "5.640000"
       ],
       "error": null,
-      "version": 2
+      "version": 1
     }
   ]
 }
