@@ -9312,6 +9312,22 @@
           "new": 745886
         }
       }
+    },
+    {
+      "recordKey": "USA|2026-12-24",
+      "ticker": "USA",
+      "sessionDate": "2026-12-24",
+      "kind": "revised",
+      "fromVersion": 1,
+      "toVersion": 2,
+      "detectedAt": "2026-12-26T03:16:55Z",
+      "source": "Yahoo Finance via yfinance",
+      "changes": {
+        "volume": {
+          "old": 745886,
+          "new": 745900
+        }
+      }
     }
   ]
 }

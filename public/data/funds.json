@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T03:19:13Z",
+  "generatedAt": "2026-12-26T03:16:55Z",
   "marketSession": "2026-12-24",
   "source": "Yahoo Finance via yfinance",
   "currency": "USD",
@@ -126,7 +126,7 @@
       "sessionDate": "2026-12-24",
       "status": "priced",
       "price": "5.700000",
-      "volume": 745886,
+      "volume": 745900,
       "returns": {
         "oneDay": "+1.06%",
         "oneWeek": "+3.64%",
@@ -148,7 +148,7 @@
         "5.700000"
       ],
       "error": null,
-      "version": 1
+      "version": 2
     }
   ]
 }
