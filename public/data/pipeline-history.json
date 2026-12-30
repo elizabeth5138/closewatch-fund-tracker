@@ -2,15 +2,6 @@
   "schemaVersion": 1,
   "runs": [
     {
-      "sessionDate": "2026-09-28",
-      "generatedAt": "2026-09-29T02:41:22Z",
-      "expected": 4,
-      "resolved": 4,
-      "priced": 4,
-      "failed": 0,
-      "status": "succeeded"
-    },
-    {
       "sessionDate": "2026-09-29",
       "generatedAt": "2026-09-30T02:18:44Z",
       "expected": 4,
@@ -535,6 +526,15 @@
     {
       "sessionDate": "2026-12-28",
       "generatedAt": "2026-12-29T04:49:49Z",
+      "expected": 4,
+      "resolved": 4,
+      "priced": 4,
+      "failed": 0,
+      "status": "succeeded"
+    },
+    {
+      "sessionDate": "2026-12-29",
+      "generatedAt": "2026-12-30T03:41:00Z",
       "expected": 4,
       "resolved": 4,
       "priced": 4,
